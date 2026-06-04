@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(npm run *)",
+      "PowerShell(Get-Process *)",
+      "PowerShell(Invoke-RestMethod -Uri 'http://localhost:5000/health' -Method Get | ConvertTo-Json -Depth 5)",
+      "PowerShell(.\\\\final-test.ps1)"
+    ]
+  }
+}
